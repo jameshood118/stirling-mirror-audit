@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this archive, please cite it as below."
+title: "A two-sided integral-point classification and the Stirling mirror problem"
+authors:
+  - family-names: "Eisold"
+    given-names: "Brian"
+contributors:
+  - family-names: "Hood"
+    given-names: "James Jerrell"
+    affiliation: "Saiph House LLC"
+    role: "Researcher"
+license: "CC-BY-4.0"
+date-released: "2026-12-23"
+references:
+  - type: article
+    title: "Triangular numbers on the third near-diagonal of the Stirling triangle"
+    authors:
+      - family-names: "Eisold"
+        given-names: "Brian"
+    doi: "10.5281/zenodo.25608268"

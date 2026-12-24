@@ -1,0 +1,26 @@
+{
+  "title": "A two-sided integral-point classification and the Stirling mirror problem",
+  "description": "Addendum to the 19 December 2026 Stirling-triangular proof candidate (DOI: 10.5281/zenodo.25608268). Extends the integral-point classification on C: z^2 = 6f(x) to both half-lines |x| >= 4 via the mirror identity P1(n) = P2(3-n), yielding a candidate classification for unsigned first-kind Stirling numbers c(n, n-3) = T_m. Preserves inherited Magma V2.30-1 Lemma 8 dependency and AI-assistance disclosure (ChatGPT / Atlas).",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "Eisold, Brian"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Hood, James Jerrell",
+      "affiliation": "Saiph House LLC",
+      "type": "Researcher"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25608268",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

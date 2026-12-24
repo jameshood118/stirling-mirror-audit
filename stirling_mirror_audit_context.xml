@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<project_context_override id="STIRLING_MIRROR_AUDIT" parent_master="SaiphHouse_Context.xml" version="1.1.0" last_audited="2026-12-24T14:21:00-05:00">
+  <metadata>
+    <owner>James Jerrell Hood (jameshood118)</owner>
+    <entity>Saiph House LLC (EIN: 42-4369705)</entity>
+    <storage_target>/home/jameshood118/projects/stirling-mirror-audit/stirling_mirror_audit_context.xml</storage_target>
+    <governance_standard>S.A.F.E.H.O.O.D. / Human OS Manifest v13.0.0 / Isaac Protocol / WCAG 2.2 AA</governance_standard>
+    <purpose>Standalone clean-room verification repository for Brian Eisold's Stirling Mirror Theorem addendum (23 Dec 2026), linked back to stirling-triangular-audit (DOI 10.5281/zenodo.25608268).</purpose>
+  </metadata>
+  <parent_deposit>
+    <repo>https://github.com/jameshood118/stirling-triangular-audit</repo>
+    <doi>10.5281/zenodo.25608268</doi>
+    <relationship>isSupplementTo</relationship>
+  </parent_deposit>
+  <source_artifacts>
+    <email_thread subject="Stirling Mirror Theorem" from="b.g.eisold@gmail.com" received="2026-12-24T15:44:17Z" />
+    <attachment path="docs/Eisold_Stirling_Mirror_Addendum.pdf" pages="4" draft_date="2026-12-23" />
+    <attachment path="docs/image1.jpeg" description="Summary graphic for first-kind corollary c(4,1) = 6" />
+  </source_artifacts>
+  <verification_receipt status="PASS" timestamp="2026-12-24T14:21:00-05:00">
+    <script>scripts/verify_mirror_addendum.py</script>
+    <log>logs/verify_mirror_local.log</log>
+    <checks>
+      <check>Mirror identity P1(n) == P2(3 - n): PASS</check>
+      <check>All 8 positive x-pairs (16 signed affine points) satisfy z^2 = 6f(x): PASS</check>
+      <check>Second-kind corollary values S(n, n-3) = T_m: (4,1)=1, (5,5)=15, (14,363)=66066: PASS</check>
+      <check>First-kind corollary value c(4, 1) = T_3 = 6: PASS</check>
+      <check>Section 4 loose bound: 1564 * ln(10) = 3601.24 &lt; 4692: PASS</check>
+      <check>Zone.Identifier sidecars evicted; XML_OK; PRECHECK_PASS</check>
+    </checks>
+  </verification_receipt>
+  <open_seams>
+    <seam>Companion Python supplement referenced on PDF page 4 was not attached to the 2026-12-24 email.</seam>
+    <seam>Inherited Magma V2.30-1 magma_basis_recheck.m (Lemma 8 Mordell-Weil full rank and saturation certification) remains external.</seam>
+    <seam>Minor draft typos noted: p.2 'depend on 2' (for 'x') and p.4 loose upper bound 1564*log(10) &lt; 4692 (actual ~3601.24, safe).</seam>
+  </open_seams>
+  <delta_log>
+    <entry version="1.0.0" timestamp="2026-12-24T14:20:00-05:00" task="REPO_INIT">Initialized standalone stirling-mirror-audit scaffold linked to stirling-triangular-audit (10.5281/zenodo.25608268) with LICENSE, Uncle Entity README.md, Zenodo metadata, and independent algebraic verifier.</entry>
+    <entry version="1.1.0" timestamp="2026-12-24T14:21:00-05:00" task="PRECHECK_AND_VERIFICATION_PASS">Evicted Zone.Identifier sidecars and recorded PRECHECK_PASS (XML_OK + all 5 static algebraic checks in logs/verify_mirror_local.log).</entry>
+  </delta_log>
+</project_context_override>

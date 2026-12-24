@@ -1,0 +1,6 @@
+PASS: Mirror identity P1(n) == P2(3 - n)
+PASS: All 8 positive x-pairs (16 signed affine points) satisfy z^2 = 6f(x)
+PASS: Second-kind corollary values S(n, n-3) = T_m verified: (4,1)=1, (5,5)=15, (14,363)=66066
+PASS: First-kind corollary value c(4, 1) = T_3 = 6 verified
+PASS: 1564 * ln(10) = 3601.24 < 4692 (loose upper bound holds)
+VERIFICATION_PASS: static algebra & explicit points
