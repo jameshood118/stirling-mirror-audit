@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<project_context_override id="STIRLING_MIRROR_AUDIT" parent_master="SaiphHouse_Context.xml" version="1.1.0" last_audited="2026-12-24T14:21:00-05:00">
+<project_context_override id="STIRLING_MIRROR_AUDIT" parent_master="SaiphHouse_Context.xml" version="1.2.0" last_audited="2026-12-24T14:35:00-05:00">
   <metadata>
     <owner>James Jerrell Hood (jameshood118)</owner>
     <entity>Saiph House LLC (EIN: 42-4369705)</entity>
@@ -12,6 +12,10 @@
     <doi>10.5281/zenodo.25608268</doi>
     <relationship>isSupplementTo</relationship>
   </parent_deposit>
+  <zenodo_deposit>
+    <release_tag>v1.0.0</release_tag>
+    <version_doi url="https://doi.org/10.5281/zenodo.25612721">10.5281/zenodo.25612721</version_doi>
+  </zenodo_deposit>
   <source_artifacts>
     <email_thread subject="Stirling Mirror Theorem" from="b.g.eisold@gmail.com" received="2026-12-24T15:44:17Z" />
     <attachment path="docs/Eisold_Stirling_Mirror_Addendum.pdf" pages="4" draft_date="2026-12-23" />
@@ -37,5 +41,6 @@
   <delta_log>
     <entry version="1.0.0" timestamp="2026-12-24T14:20:00-05:00" task="REPO_INIT">Initialized standalone stirling-mirror-audit scaffold linked to stirling-triangular-audit (10.5281/zenodo.25608268) with LICENSE, Uncle Entity README.md, Zenodo metadata, and independent algebraic verifier.</entry>
     <entry version="1.1.0" timestamp="2026-12-24T14:21:00-05:00" task="PRECHECK_AND_VERIFICATION_PASS">Evicted Zone.Identifier sidecars and recorded PRECHECK_PASS (XML_OK + all 5 static algebraic checks in logs/verify_mirror_local.log).</entry>
+    <entry version="1.2.0" timestamp="2026-12-24T14:35:00-05:00" task="ZENODO_V1_0_0_DOI_BACKFILL">Re-triggered Zenodo webhook on Release v1.0.0 (48a52d0) and backfilled minted Version DOI 10.5281/zenodo.25612721 into README.md and context ledger.</entry>
   </delta_log>
 </project_context_override>

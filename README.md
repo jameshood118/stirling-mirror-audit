@@ -1,5 +1,8 @@
 # A Two-Sided Integral-Point Classification and the Stirling Mirror Problem
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25612721.svg)](https://doi.org/10.5281/zenodo.25612721)
+
+
 > "We don't assume what the other pilot meant—we match the box on the paper to the box on the screen, link the parent receipt, and keep the seams visible."
 
 This is a **standalone clean-room verification archive** for **Brian Eisold's** 23 December 2026 addendum (*A two-sided integral-point classification and the Stirling mirror problem*). It is linked directly as a supplement to the 19 December 2026 proof candidate:
