@@ -6,14 +6,16 @@
   "license": "CC-BY-4.0",
   "creators": [
     {
-      "name": "Eisold, Brian"
+      "name": "Eisold, Brian",
+      "orcid": "0009-0000-7909-6807"
     }
   ],
   "contributors": [
     {
       "name": "Hood, James Jerrell",
       "affiliation": "Saiph House LLC",
-      "type": "Researcher"
+      "type": "Researcher",
+      "orcid": "0009-0002-6456-7295"
     }
   ],
   "related_identifiers": [
